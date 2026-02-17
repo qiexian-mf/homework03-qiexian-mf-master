@@ -1,0 +1,9 @@
+# 忽略 node_modules（最重要！）
+node_modules/
+
+# 忽略系统生成的文件（Windows/Mac 常见）
+.DS_Store
+Thumbs.db
+*.log
+
+# 如果你以后有环境变量文件，也可以加
